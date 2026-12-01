@@ -31,3 +31,9 @@ Keep only the Supabase publishable/anon key in browser code; never expose a serv
 - `config.js` — preserve your existing Supabase connection settings
 
 The old project and offers/needs database tables, if already created, are left untouched. They are no longer part of the site interface.
+
+## Competency character system
+
+The character profiles use five attributes: Promoter, Initiator, Contributor, Maker and Teacher. New members distribute 10 starting points during registration; administrators can add further points with a reason, creating a public achievement history.
+
+After deploying the updated site, run `competencies-setup.sql` once in the Supabase SQL Editor, after the existing database and admin setup scripts. The migration gives existing members a balanced 10-point starting allocation, adds the awards ledger, and installs the admin-only award function and profile-field protections.

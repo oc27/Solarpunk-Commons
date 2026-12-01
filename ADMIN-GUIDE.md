@@ -19,3 +19,7 @@ Deleting a research question also deletes its associated responses. The admin pa
 The profile-field editor currently configures the five existing fields (`name`, `location`, `introduction`, `interests`, `contribution`). It does not create brand-new database fields or change the available interest checkbox choices. Those are a later extension and require a deliberate data-model change.
 
 Only accounts whose `profiles.is_admin` value is true can write through the admin tools. The public publishable key in `config.js` is expected; access is enforced by Supabase Row Level Security, not by hiding the admin page.
+
+## Competency points
+
+Run `competencies-setup.sql` once in Supabase SQL Editor after the existing database and admin setup. The Admin page then includes an Award competency points panel. Choose a member, one of the five attributes, a point amount and a reason. Awards appear in the member's public character profile and achievement history. Only accounts with `is_admin = true` can award points; the database function enforces this.
